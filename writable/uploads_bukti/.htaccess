@@ -1,0 +1,9 @@
+# Bukti pembayaran bersifat privat: tidak boleh diakses langsung lewat URL.
+# Admin melihatnya lewat admin/bukti.php (wajib login).
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

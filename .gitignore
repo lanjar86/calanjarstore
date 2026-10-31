@@ -1,0 +1,28 @@
+# Rahasia & data privat
+.env
+
+# Dependensi & hasil build
+vendor/
+
+# Folder writable (isi dibuat otomatis oleh aplikasi)
+writable/cache/*
+!writable/cache/index.html
+writable/logs/*
+!writable/logs/index.html
+writable/session/*
+!writable/session/index.html
+writable/debugbar/*
+writable/uploads/*
+!writable/uploads/index.html
+writable/ratelimit/*
+!writable/ratelimit/.htaccess
+!writable/ratelimit/.gitkeep
+writable/uploads_bukti/*
+!writable/uploads_bukti/.htaccess
+!writable/uploads_bukti/.gitkeep
+
+# Editor / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
